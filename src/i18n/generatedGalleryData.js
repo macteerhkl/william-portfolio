@@ -920,11 +920,11 @@ export const projects = [
     }
   },
   {
-    "id": "dynamic-25ea9baba4a833466ced38f851d482",
-    "slug": "25ea9baba4a833466ced38f851d482",
+    "id": "dynamic-43",
+    "slug": "43",
     "title": {
-      "zh": "25ea9baba4a833466ced38f851d482",
-      "en": "25ea9baba4a833466ced38f851d482"
+      "zh": "43",
+      "en": "43"
     },
     "summary": {
       "zh": "动态内容",
@@ -942,18 +942,18 @@ export const projects = [
       "aspectRatio": 1.7777777777777777
     },
     "gallery": [],
-    "previewVideo": "/media/gallery/dynamic/25ea9baba4a833466ced38f851d482.mp4",
+    "previewVideo": "/media/gallery/dynamic/43.mp4",
     "thumb": {
       "src": null,
       "fallback": null
     }
   },
   {
-    "id": "dynamic-2c56701f1d9537a6970dd7537bbeb3",
-    "slug": "2c56701f1d9537a6970dd7537bbeb3",
+    "id": "dynamic-578",
+    "slug": "578",
     "title": {
-      "zh": "2c56701f1d9537a6970dd7537bbeb3",
-      "en": "2c56701f1d9537a6970dd7537bbeb3"
+      "zh": "578",
+      "en": "578"
     },
     "summary": {
       "zh": "动态内容",
@@ -971,7 +971,7 @@ export const projects = [
       "aspectRatio": 1.7777777777777777
     },
     "gallery": [],
-    "previewVideo": "/media/gallery/dynamic/2c56701f1d9537a6970dd7537bbeb3.mp4",
+    "previewVideo": "/media/gallery/dynamic/578.mp4",
     "thumb": {
       "src": null,
       "fallback": null
@@ -1014,11 +1014,11 @@ export const projects = [
     }
   },
   {
-    "id": "dynamic-7ee2940d9d36e8ca8fa80d015a10f9",
-    "slug": "7ee2940d9d36e8ca8fa80d015a10f9",
+    "id": "dynamic-789",
+    "slug": "789",
     "title": {
-      "zh": "7ee2940d9d36e8ca8fa80d015a10f9",
-      "en": "7ee2940d9d36e8ca8fa80d015a10f9"
+      "zh": "789",
+      "en": "789"
     },
     "summary": {
       "zh": "动态内容",
@@ -1036,7 +1036,7 @@ export const projects = [
       "aspectRatio": 1.7777777777777777
     },
     "gallery": [],
-    "previewVideo": "/media/gallery/dynamic/7ee2940d9d36e8ca8fa80d015a10f9.mp4",
+    "previewVideo": "/media/gallery/dynamic/789.mp4",
     "thumb": {
       "src": null,
       "fallback": null
