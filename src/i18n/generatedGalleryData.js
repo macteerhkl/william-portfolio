@@ -24,7 +24,7 @@ export const projects = [
       "en": "Design work"
     },
     "group": "design",
-    "coverSrc": "/media/gallery/design/0000/AHLT0003-0.jpg",
+    "coverSrc": "/media/gallery/design/0000/AHLT0003-0.webp",
     "coverDimensions": {
       "width": 1500,
       "height": 1500,
@@ -32,31 +32,31 @@ export const projects = [
     },
     "gallery": [
       {
-        "src": "/media/gallery/design/0000/AHLT0003-0.jpg",
+        "src": "/media/gallery/design/0000/AHLT0003-0.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/0000/AHLT0003-1.jpg",
+        "src": "/media/gallery/design/0000/AHLT0003-1.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/0000/AHLT0003-2.jpg",
+        "src": "/media/gallery/design/0000/AHLT0003-2.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/0000/AHLT0003-3.jpg",
+        "src": "/media/gallery/design/0000/AHLT0003-3.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/0000/AHLT0003-4.jpg",
+        "src": "/media/gallery/design/0000/AHLT0003-4.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
@@ -64,8 +64,8 @@ export const projects = [
     ],
     "previewVideo": null,
     "thumb": {
-      "src": "/media/gallery/design/0000/AHLT0003-0.jpg",
-      "fallback": "/media/gallery/design/0000/AHLT0003-0.jpg"
+      "src": "/media/gallery/design/0000/AHLT0003-0.webp",
+      "fallback": "/media/gallery/design/0000/AHLT0003-0.webp"
     }
   },
   {
@@ -84,7 +84,7 @@ export const projects = [
       "en": "Design work"
     },
     "group": "design",
-    "coverSrc": "/media/gallery/design/00002/捆绑摩托车-02.jpg",
+    "coverSrc": "/media/gallery/design/00002/捆绑摩托车-02.webp",
     "coverDimensions": {
       "width": 1500,
       "height": 1500,
@@ -92,19 +92,19 @@ export const projects = [
     },
     "gallery": [
       {
-        "src": "/media/gallery/design/00002/捆绑摩托车-02.jpg",
+        "src": "/media/gallery/design/00002/捆绑摩托车-02.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/00002/捆绑摩托车-03.jpg",
+        "src": "/media/gallery/design/00002/捆绑摩托车-03.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/00002/捆绑摩托车.jpg",
+        "src": "/media/gallery/design/00002/捆绑摩托车.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
@@ -112,8 +112,8 @@ export const projects = [
     ],
     "previewVideo": null,
     "thumb": {
-      "src": "/media/gallery/design/00002/捆绑摩托车-02.jpg",
-      "fallback": "/media/gallery/design/00002/捆绑摩托车-02.jpg"
+      "src": "/media/gallery/design/00002/捆绑摩托车-02.webp",
+      "fallback": "/media/gallery/design/00002/捆绑摩托车-02.webp"
     }
   },
   {
@@ -132,7 +132,7 @@ export const projects = [
       "en": "Design work"
     },
     "group": "design",
-    "coverSrc": "/media/gallery/design/0004/xstrap主页.jpg",
+    "coverSrc": "/media/gallery/design/0004/xstrap主页.webp",
     "coverDimensions": {
       "width": 1500,
       "height": 1500,
@@ -140,13 +140,13 @@ export const projects = [
     },
     "gallery": [
       {
-        "src": "/media/gallery/design/0004/xstrap主页.jpg",
+        "src": "/media/gallery/design/0004/xstrap主页.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/0004/xstrap主页02.jpg",
+        "src": "/media/gallery/design/0004/xstrap主页02.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
@@ -154,8 +154,8 @@ export const projects = [
     ],
     "previewVideo": null,
     "thumb": {
-      "src": "/media/gallery/design/0004/xstrap主页.jpg",
-      "fallback": "/media/gallery/design/0004/xstrap主页.jpg"
+      "src": "/media/gallery/design/0004/xstrap主页.webp",
+      "fallback": "/media/gallery/design/0004/xstrap主页.webp"
     }
   },
   {
@@ -174,7 +174,7 @@ export const projects = [
       "en": "Design work"
     },
     "group": "design",
-    "coverSrc": "/media/gallery/design/16019/16019.jpg",
+    "coverSrc": "/media/gallery/design/16019/16019.webp",
     "coverDimensions": {
       "width": 1500,
       "height": 1500,
@@ -182,7 +182,7 @@ export const projects = [
     },
     "gallery": [
       {
-        "src": "/media/gallery/design/16019/16019.jpg",
+        "src": "/media/gallery/design/16019/16019.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
@@ -190,8 +190,8 @@ export const projects = [
     ],
     "previewVideo": null,
     "thumb": {
-      "src": "/media/gallery/design/16019/16019.jpg",
-      "fallback": "/media/gallery/design/16019/16019.jpg"
+      "src": "/media/gallery/design/16019/16019.webp",
+      "fallback": "/media/gallery/design/16019/16019.webp"
     }
   },
   {
@@ -210,7 +210,7 @@ export const projects = [
       "en": "Design work"
     },
     "group": "design",
-    "coverSrc": "/media/gallery/design/16031/16031-01.jpg",
+    "coverSrc": "/media/gallery/design/16031/16031-01.webp",
     "coverDimensions": {
       "width": 1500,
       "height": 1500,
@@ -218,49 +218,49 @@ export const projects = [
     },
     "gallery": [
       {
-        "src": "/media/gallery/design/16031/16031-01.jpg",
+        "src": "/media/gallery/design/16031/16031-01.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/16031/16031-02.jpg",
+        "src": "/media/gallery/design/16031/16031-02.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/16031/16031-03.jpg",
+        "src": "/media/gallery/design/16031/16031-03.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/16031/16031-04.jpg",
+        "src": "/media/gallery/design/16031/16031-04.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/16031/16031-05.jpg",
+        "src": "/media/gallery/design/16031/16031-05.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/16031/16031-06.jpg",
+        "src": "/media/gallery/design/16031/16031-06.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/16031/16031-07.jpg",
+        "src": "/media/gallery/design/16031/16031-07.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/16031/16031-08.jpg",
+        "src": "/media/gallery/design/16031/16031-08.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
@@ -268,8 +268,8 @@ export const projects = [
     ],
     "previewVideo": null,
     "thumb": {
-      "src": "/media/gallery/design/16031/16031-01.jpg",
-      "fallback": "/media/gallery/design/16031/16031-01.jpg"
+      "src": "/media/gallery/design/16031/16031-01.webp",
+      "fallback": "/media/gallery/design/16031/16031-01.webp"
     }
   },
   {
@@ -288,7 +288,7 @@ export const projects = [
       "en": "Design work"
     },
     "group": "design",
-    "coverSrc": "/media/gallery/design/16094/16094-02.jpg",
+    "coverSrc": "/media/gallery/design/16094/16094-02.webp",
     "coverDimensions": {
       "width": 1500,
       "height": 1500,
@@ -296,43 +296,43 @@ export const projects = [
     },
     "gallery": [
       {
-        "src": "/media/gallery/design/16094/16094-02.jpg",
+        "src": "/media/gallery/design/16094/16094-02.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/16094/16094-03.jpg",
+        "src": "/media/gallery/design/16094/16094-03.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/16094/16094-04.jpg",
+        "src": "/media/gallery/design/16094/16094-04.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/16094/16094-05.jpg",
+        "src": "/media/gallery/design/16094/16094-05.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/16094/16094-07.jpg",
+        "src": "/media/gallery/design/16094/16094-07.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/16094/16094-08.jpg",
+        "src": "/media/gallery/design/16094/16094-08.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/16094/16094.jpg",
+        "src": "/media/gallery/design/16094/16094.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
@@ -340,8 +340,8 @@ export const projects = [
     ],
     "previewVideo": null,
     "thumb": {
-      "src": "/media/gallery/design/16094/16094-02.jpg",
-      "fallback": "/media/gallery/design/16094/16094-02.jpg"
+      "src": "/media/gallery/design/16094/16094-02.webp",
+      "fallback": "/media/gallery/design/16094/16094-02.webp"
     }
   },
   {
@@ -360,7 +360,7 @@ export const projects = [
       "en": "Design work"
     },
     "group": "design",
-    "coverSrc": "/media/gallery/design/16095/16095-01.jpg",
+    "coverSrc": "/media/gallery/design/16095/16095-01.webp",
     "coverDimensions": {
       "width": 1500,
       "height": 1500,
@@ -368,49 +368,49 @@ export const projects = [
     },
     "gallery": [
       {
-        "src": "/media/gallery/design/16095/16095-01.jpg",
+        "src": "/media/gallery/design/16095/16095-01.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/16095/16095-02.jpg",
+        "src": "/media/gallery/design/16095/16095-02.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/16095/16095-03.jpg",
+        "src": "/media/gallery/design/16095/16095-03.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/16095/16095-04.jpg",
+        "src": "/media/gallery/design/16095/16095-04.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/16095/16095-05.jpg",
+        "src": "/media/gallery/design/16095/16095-05.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/16095/16095-06.jpg",
+        "src": "/media/gallery/design/16095/16095-06.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/16095/16095-07.jpg",
+        "src": "/media/gallery/design/16095/16095-07.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/16095/16095.jpg",
+        "src": "/media/gallery/design/16095/16095.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
@@ -418,8 +418,8 @@ export const projects = [
     ],
     "previewVideo": null,
     "thumb": {
-      "src": "/media/gallery/design/16095/16095-01.jpg",
-      "fallback": "/media/gallery/design/16095/16095-01.jpg"
+      "src": "/media/gallery/design/16095/16095-01.webp",
+      "fallback": "/media/gallery/design/16095/16095-01.webp"
     }
   },
   {
@@ -438,7 +438,7 @@ export const projects = [
       "en": "Design work"
     },
     "group": "design",
-    "coverSrc": "/media/gallery/design/16096/16096-01.jpg",
+    "coverSrc": "/media/gallery/design/16096/16096-01.webp",
     "coverDimensions": {
       "width": 1500,
       "height": 1500,
@@ -446,43 +446,43 @@ export const projects = [
     },
     "gallery": [
       {
-        "src": "/media/gallery/design/16096/16096-01.jpg",
+        "src": "/media/gallery/design/16096/16096-01.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/16096/16096-02.jpg",
+        "src": "/media/gallery/design/16096/16096-02.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/16096/16096-03.jpg",
+        "src": "/media/gallery/design/16096/16096-03.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/16096/16096-04.jpg",
+        "src": "/media/gallery/design/16096/16096-04.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/16096/16096-05.jpg",
+        "src": "/media/gallery/design/16096/16096-05.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/16096/16096-06.jpg",
+        "src": "/media/gallery/design/16096/16096-06.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/16096/16096.jpg",
+        "src": "/media/gallery/design/16096/16096.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
@@ -490,8 +490,8 @@ export const projects = [
     ],
     "previewVideo": null,
     "thumb": {
-      "src": "/media/gallery/design/16096/16096-01.jpg",
-      "fallback": "/media/gallery/design/16096/16096-01.jpg"
+      "src": "/media/gallery/design/16096/16096-01.webp",
+      "fallback": "/media/gallery/design/16096/16096-01.webp"
     }
   },
   {
@@ -510,7 +510,7 @@ export const projects = [
       "en": "Design work"
     },
     "group": "design",
-    "coverSrc": "/media/gallery/design/16097/16097.jpg",
+    "coverSrc": "/media/gallery/design/16097/16097.webp",
     "coverDimensions": {
       "width": 1500,
       "height": 1500,
@@ -518,7 +518,7 @@ export const projects = [
     },
     "gallery": [
       {
-        "src": "/media/gallery/design/16097/16097.jpg",
+        "src": "/media/gallery/design/16097/16097.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
@@ -526,8 +526,8 @@ export const projects = [
     ],
     "previewVideo": null,
     "thumb": {
-      "src": "/media/gallery/design/16097/16097.jpg",
-      "fallback": "/media/gallery/design/16097/16097.jpg"
+      "src": "/media/gallery/design/16097/16097.webp",
+      "fallback": "/media/gallery/design/16097/16097.webp"
     }
   },
   {
@@ -546,7 +546,7 @@ export const projects = [
       "en": "Design work"
     },
     "group": "design",
-    "coverSrc": "/media/gallery/design/28/28件套带模板-01.jpg",
+    "coverSrc": "/media/gallery/design/28/28件套带模板-01.webp",
     "coverDimensions": {
       "width": 1500,
       "height": 1500,
@@ -554,49 +554,49 @@ export const projects = [
     },
     "gallery": [
       {
-        "src": "/media/gallery/design/28/28件套带模板-01.jpg",
+        "src": "/media/gallery/design/28/28件套带模板-01.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/28/28件套带模板-02.jpg",
+        "src": "/media/gallery/design/28/28件套带模板-02.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/28/28件套带模板-03.jpg",
+        "src": "/media/gallery/design/28/28件套带模板-03.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/28/28件套带模板-04.jpg",
+        "src": "/media/gallery/design/28/28件套带模板-04.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/28/28件套带模板-05.jpg",
+        "src": "/media/gallery/design/28/28件套带模板-05.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/28/28件套带模板-06.jpg",
+        "src": "/media/gallery/design/28/28件套带模板-06.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/28/28件套带模板-07.jpg",
+        "src": "/media/gallery/design/28/28件套带模板-07.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/28/28件套带模板-08.jpg",
+        "src": "/media/gallery/design/28/28件套带模板-08.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
@@ -604,8 +604,8 @@ export const projects = [
     ],
     "previewVideo": null,
     "thumb": {
-      "src": "/media/gallery/design/28/28件套带模板-01.jpg",
-      "fallback": "/media/gallery/design/28/28件套带模板-01.jpg"
+      "src": "/media/gallery/design/28/28件套带模板-01.webp",
+      "fallback": "/media/gallery/design/28/28件套带模板-01.webp"
     }
   },
   {
@@ -624,7 +624,7 @@ export const projects = [
       "en": "Design work"
     },
     "group": "design",
-    "coverSrc": "/media/gallery/design/32031/32031-0.jpg",
+    "coverSrc": "/media/gallery/design/32031/32031-0.webp",
     "coverDimensions": {
       "width": 1500,
       "height": 1500,
@@ -632,13 +632,13 @@ export const projects = [
     },
     "gallery": [
       {
-        "src": "/media/gallery/design/32031/32031-0.jpg",
+        "src": "/media/gallery/design/32031/32031-0.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/32031/32031.jpg",
+        "src": "/media/gallery/design/32031/32031.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
@@ -646,8 +646,8 @@ export const projects = [
     ],
     "previewVideo": null,
     "thumb": {
-      "src": "/media/gallery/design/32031/32031-0.jpg",
-      "fallback": "/media/gallery/design/32031/32031-0.jpg"
+      "src": "/media/gallery/design/32031/32031-0.webp",
+      "fallback": "/media/gallery/design/32031/32031-0.webp"
     }
   },
   {
@@ -666,7 +666,7 @@ export const projects = [
       "en": "Design work"
     },
     "group": "design",
-    "coverSrc": "/media/gallery/design/35002/35002,35003,35004,35005.jpg",
+    "coverSrc": "/media/gallery/design/35002/35002,35003,35004,35005.webp",
     "coverDimensions": {
       "width": 1500,
       "height": 1500,
@@ -674,13 +674,13 @@ export const projects = [
     },
     "gallery": [
       {
-        "src": "/media/gallery/design/35002/35002,35003,35004,35005.jpg",
+        "src": "/media/gallery/design/35002/35002,35003,35004,35005.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/35002/35002-0.jpg",
+        "src": "/media/gallery/design/35002/35002-0.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
@@ -688,8 +688,8 @@ export const projects = [
     ],
     "previewVideo": null,
     "thumb": {
-      "src": "/media/gallery/design/35002/35002,35003,35004,35005.jpg",
-      "fallback": "/media/gallery/design/35002/35002,35003,35004,35005.jpg"
+      "src": "/media/gallery/design/35002/35002,35003,35004,35005.webp",
+      "fallback": "/media/gallery/design/35002/35002,35003,35004,35005.webp"
     }
   },
   {
@@ -708,7 +708,7 @@ export const projects = [
       "en": "Design work"
     },
     "group": "design",
-    "coverSrc": "/media/gallery/design/61817/61817-01.jpg",
+    "coverSrc": "/media/gallery/design/61817/61817-01.webp",
     "coverDimensions": {
       "width": 1500,
       "height": 1500,
@@ -716,43 +716,43 @@ export const projects = [
     },
     "gallery": [
       {
-        "src": "/media/gallery/design/61817/61817-01.jpg",
+        "src": "/media/gallery/design/61817/61817-01.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/61817/61817-02.jpg",
+        "src": "/media/gallery/design/61817/61817-02.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/61817/61817-03jpg.jpg",
+        "src": "/media/gallery/design/61817/61817-03jpg.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/61817/61817-04jpg.jpg",
+        "src": "/media/gallery/design/61817/61817-04jpg.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/61817/61817-05jpg.jpg",
+        "src": "/media/gallery/design/61817/61817-05jpg.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/61817/61817.jpg",
+        "src": "/media/gallery/design/61817/61817.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/61817/IMG_3952.jpg",
+        "src": "/media/gallery/design/61817/IMG_3952.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
@@ -760,8 +760,8 @@ export const projects = [
     ],
     "previewVideo": null,
     "thumb": {
-      "src": "/media/gallery/design/61817/61817-01.jpg",
-      "fallback": "/media/gallery/design/61817/61817-01.jpg"
+      "src": "/media/gallery/design/61817/61817-01.webp",
+      "fallback": "/media/gallery/design/61817/61817-01.webp"
     }
   },
   {
@@ -780,7 +780,7 @@ export const projects = [
       "en": "Design work"
     },
     "group": "design",
-    "coverSrc": "/media/gallery/design/fk/psd复刻-01.jpg",
+    "coverSrc": "/media/gallery/design/fk/psd复刻-01.webp",
     "coverDimensions": {
       "width": 1500,
       "height": 1500,
@@ -788,43 +788,43 @@ export const projects = [
     },
     "gallery": [
       {
-        "src": "/media/gallery/design/fk/psd复刻-01.jpg",
+        "src": "/media/gallery/design/fk/psd复刻-01.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/fk/psd复刻-02.jpg",
+        "src": "/media/gallery/design/fk/psd复刻-02.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/fk/psd复刻-03.jpg",
+        "src": "/media/gallery/design/fk/psd复刻-03.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/fk/psd复刻-04.jpg",
+        "src": "/media/gallery/design/fk/psd复刻-04.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/fk/psd复刻-05.jpg",
+        "src": "/media/gallery/design/fk/psd复刻-05.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/fk/psd复刻-06.jpg",
+        "src": "/media/gallery/design/fk/psd复刻-06.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/fk/psd复刻-07.jpg",
+        "src": "/media/gallery/design/fk/psd复刻-07.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
@@ -832,8 +832,8 @@ export const projects = [
     ],
     "previewVideo": null,
     "thumb": {
-      "src": "/media/gallery/design/fk/psd复刻-01.jpg",
-      "fallback": "/media/gallery/design/fk/psd复刻-01.jpg"
+      "src": "/media/gallery/design/fk/psd复刻-01.webp",
+      "fallback": "/media/gallery/design/fk/psd复刻-01.webp"
     }
   },
   {
@@ -852,7 +852,7 @@ export const projects = [
       "en": "Design work"
     },
     "group": "design",
-    "coverSrc": "/media/gallery/design/fk2/cdr2017-个人英语工作室-转曲线.jpg",
+    "coverSrc": "/media/gallery/design/fk2/cdr2017-个人英语工作室-转曲线.webp",
     "coverDimensions": {
       "width": 1500,
       "height": 1500,
@@ -860,25 +860,25 @@ export const projects = [
     },
     "gallery": [
       {
-        "src": "/media/gallery/design/fk2/cdr2017-个人英语工作室-转曲线.jpg",
+        "src": "/media/gallery/design/fk2/cdr2017-个人英语工作室-转曲线.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/fk2/灯箱.jpg",
+        "src": "/media/gallery/design/fk2/灯箱.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/fk2/瑞丽沙龙.jpg",
+        "src": "/media/gallery/design/fk2/瑞丽沙龙.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
       },
       {
-        "src": "/media/gallery/design/fk2/肉夹馍.jpg",
+        "src": "/media/gallery/design/fk2/肉夹馍.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
@@ -886,8 +886,8 @@ export const projects = [
     ],
     "previewVideo": null,
     "thumb": {
-      "src": "/media/gallery/design/fk2/cdr2017-个人英语工作室-转曲线.jpg",
-      "fallback": "/media/gallery/design/fk2/cdr2017-个人英语工作室-转曲线.jpg"
+      "src": "/media/gallery/design/fk2/cdr2017-个人英语工作室-转曲线.webp",
+      "fallback": "/media/gallery/design/fk2/cdr2017-个人英语工作室-转曲线.webp"
     }
   },
   {
@@ -917,42 +917,6 @@ export const projects = [
     "thumb": {
       "src": null,
       "fallback": null
-    }
-  },
-  {
-    "id": "dynamic-09a752dd3a63a0bc7276549f86d344_結果",
-    "slug": "09a752dd3a63a0bc7276549f86d344_結果",
-    "title": {
-      "zh": "09a752dd3a63a0bc7276549f86d344_結果",
-      "en": "09a752dd3a63a0bc7276549f86d344_結果"
-    },
-    "summary": {
-      "zh": "动态内容",
-      "en": "Dynamic content"
-    },
-    "description": {
-      "zh": "动态内容",
-      "en": "Dynamic content"
-    },
-    "group": "dynamic",
-    "coverSrc": "/media/gallery/dynamic/09a752dd3a63a0bc7276549f86d344_結果.webp",
-    "coverDimensions": {
-      "width": 1500,
-      "height": 1500,
-      "aspectRatio": 1
-    },
-    "gallery": [
-      {
-        "src": "/media/gallery/dynamic/09a752dd3a63a0bc7276549f86d344_結果.webp",
-        "width": 1500,
-        "height": 1500,
-        "aspectRatio": 1
-      }
-    ],
-    "previewVideo": null,
-    "thumb": {
-      "src": "/media/gallery/dynamic/09a752dd3a63a0bc7276549f86d344_結果.webp",
-      "fallback": "/media/gallery/dynamic/09a752dd3a63a0bc7276549f86d344_結果.webp"
     }
   },
   {
@@ -1014,11 +978,11 @@ export const projects = [
     }
   },
   {
-    "id": "dynamic-694621877dde3cd2e86ca3fcd19aa4_結果",
-    "slug": "694621877dde3cd2e86ca3fcd19aa4_結果",
+    "id": "dynamic-694621877dde3cd2e86ca3fcd19aa4",
+    "slug": "694621877dde3cd2e86ca3fcd19aa4",
     "title": {
-      "zh": "694621877dde3cd2e86ca3fcd19aa4_結果",
-      "en": "694621877dde3cd2e86ca3fcd19aa4_結果"
+      "zh": "694621877dde3cd2e86ca3fcd19aa4",
+      "en": "694621877dde3cd2e86ca3fcd19aa4"
     },
     "summary": {
       "zh": "动态内容",
@@ -1029,7 +993,7 @@ export const projects = [
       "en": "Dynamic content"
     },
     "group": "dynamic",
-    "coverSrc": "/media/gallery/dynamic/694621877dde3cd2e86ca3fcd19aa4_結果.webp",
+    "coverSrc": "/media/gallery/dynamic/694621877dde3cd2e86ca3fcd19aa4.webp",
     "coverDimensions": {
       "width": 1500,
       "height": 1500,
@@ -1037,7 +1001,7 @@ export const projects = [
     },
     "gallery": [
       {
-        "src": "/media/gallery/dynamic/694621877dde3cd2e86ca3fcd19aa4_結果.webp",
+        "src": "/media/gallery/dynamic/694621877dde3cd2e86ca3fcd19aa4.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
@@ -1045,44 +1009,8 @@ export const projects = [
     ],
     "previewVideo": null,
     "thumb": {
-      "src": "/media/gallery/dynamic/694621877dde3cd2e86ca3fcd19aa4_結果.webp",
-      "fallback": "/media/gallery/dynamic/694621877dde3cd2e86ca3fcd19aa4_結果.webp"
-    }
-  },
-  {
-    "id": "dynamic-777dcb3b2e75ffe3f7ea7306b87392_結果",
-    "slug": "777dcb3b2e75ffe3f7ea7306b87392_結果",
-    "title": {
-      "zh": "777dcb3b2e75ffe3f7ea7306b87392_結果",
-      "en": "777dcb3b2e75ffe3f7ea7306b87392_結果"
-    },
-    "summary": {
-      "zh": "动态内容",
-      "en": "Dynamic content"
-    },
-    "description": {
-      "zh": "动态内容",
-      "en": "Dynamic content"
-    },
-    "group": "dynamic",
-    "coverSrc": "/media/gallery/dynamic/777dcb3b2e75ffe3f7ea7306b87392_結果.webp",
-    "coverDimensions": {
-      "width": 1500,
-      "height": 1500,
-      "aspectRatio": 1
-    },
-    "gallery": [
-      {
-        "src": "/media/gallery/dynamic/777dcb3b2e75ffe3f7ea7306b87392_結果.webp",
-        "width": 1500,
-        "height": 1500,
-        "aspectRatio": 1
-      }
-    ],
-    "previewVideo": null,
-    "thumb": {
-      "src": "/media/gallery/dynamic/777dcb3b2e75ffe3f7ea7306b87392_結果.webp",
-      "fallback": "/media/gallery/dynamic/777dcb3b2e75ffe3f7ea7306b87392_結果.webp"
+      "src": "/media/gallery/dynamic/694621877dde3cd2e86ca3fcd19aa4.webp",
+      "fallback": "/media/gallery/dynamic/694621877dde3cd2e86ca3fcd19aa4.webp"
     }
   },
   {
@@ -1115,11 +1043,11 @@ export const projects = [
     }
   },
   {
-    "id": "dynamic-85081e5c12c6b2cbe1994dee99415e_結果",
-    "slug": "85081e5c12c6b2cbe1994dee99415e_結果",
+    "id": "dynamic-cb248f8d3f008f9829d0f6ad4efae",
+    "slug": "cb248f8d3f008f9829d0f6ad4efae",
     "title": {
-      "zh": "85081e5c12c6b2cbe1994dee99415e_結果",
-      "en": "85081e5c12c6b2cbe1994dee99415e_結果"
+      "zh": "cb248f8d3f008f9829d0f6ad4efae",
+      "en": "cb248f8d3f008f9829d0f6ad4efae"
     },
     "summary": {
       "zh": "动态内容",
@@ -1130,7 +1058,7 @@ export const projects = [
       "en": "Dynamic content"
     },
     "group": "dynamic",
-    "coverSrc": "/media/gallery/dynamic/85081e5c12c6b2cbe1994dee99415e_結果.webp",
+    "coverSrc": "/media/gallery/dynamic/cb248f8d3f008f9829d0f6ad4efae.webp",
     "coverDimensions": {
       "width": 1500,
       "height": 1500,
@@ -1138,7 +1066,7 @@ export const projects = [
     },
     "gallery": [
       {
-        "src": "/media/gallery/dynamic/85081e5c12c6b2cbe1994dee99415e_結果.webp",
+        "src": "/media/gallery/dynamic/cb248f8d3f008f9829d0f6ad4efae.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
@@ -1146,16 +1074,16 @@ export const projects = [
     ],
     "previewVideo": null,
     "thumb": {
-      "src": "/media/gallery/dynamic/85081e5c12c6b2cbe1994dee99415e_結果.webp",
-      "fallback": "/media/gallery/dynamic/85081e5c12c6b2cbe1994dee99415e_結果.webp"
+      "src": "/media/gallery/dynamic/cb248f8d3f008f9829d0f6ad4efae.webp",
+      "fallback": "/media/gallery/dynamic/cb248f8d3f008f9829d0f6ad4efae.webp"
     }
   },
   {
-    "id": "dynamic-cb248f8d3f008f9829d0f6ad4efae7_結果",
-    "slug": "cb248f8d3f008f9829d0f6ad4efae7_結果",
+    "id": "dynamic-e8e336e550764218a9f43aeed14c1d",
+    "slug": "e8e336e550764218a9f43aeed14c1d",
     "title": {
-      "zh": "cb248f8d3f008f9829d0f6ad4efae7_結果",
-      "en": "cb248f8d3f008f9829d0f6ad4efae7_結果"
+      "zh": "e8e336e550764218a9f43aeed14c1d",
+      "en": "e8e336e550764218a9f43aeed14c1d"
     },
     "summary": {
       "zh": "动态内容",
@@ -1166,7 +1094,7 @@ export const projects = [
       "en": "Dynamic content"
     },
     "group": "dynamic",
-    "coverSrc": "/media/gallery/dynamic/cb248f8d3f008f9829d0f6ad4efae7_結果.webp",
+    "coverSrc": "/media/gallery/dynamic/e8e336e550764218a9f43aeed14c1d.webp",
     "coverDimensions": {
       "width": 1500,
       "height": 1500,
@@ -1174,7 +1102,7 @@ export const projects = [
     },
     "gallery": [
       {
-        "src": "/media/gallery/dynamic/cb248f8d3f008f9829d0f6ad4efae7_結果.webp",
+        "src": "/media/gallery/dynamic/e8e336e550764218a9f43aeed14c1d.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
@@ -1182,16 +1110,16 @@ export const projects = [
     ],
     "previewVideo": null,
     "thumb": {
-      "src": "/media/gallery/dynamic/cb248f8d3f008f9829d0f6ad4efae7_結果.webp",
-      "fallback": "/media/gallery/dynamic/cb248f8d3f008f9829d0f6ad4efae7_結果.webp"
+      "src": "/media/gallery/dynamic/e8e336e550764218a9f43aeed14c1d.webp",
+      "fallback": "/media/gallery/dynamic/e8e336e550764218a9f43aeed14c1d.webp"
     }
   },
   {
-    "id": "dynamic-e8e336e550764218a9f43aeed14c1d_結果",
-    "slug": "e8e336e550764218a9f43aeed14c1d_結果",
+    "id": "dynamic-f90cb5ad9f13fbbb8dadaa1c8eb2af",
+    "slug": "f90cb5ad9f13fbbb8dadaa1c8eb2af",
     "title": {
-      "zh": "e8e336e550764218a9f43aeed14c1d_結果",
-      "en": "e8e336e550764218a9f43aeed14c1d_結果"
+      "zh": "f90cb5ad9f13fbbb8dadaa1c8eb2af",
+      "en": "f90cb5ad9f13fbbb8dadaa1c8eb2af"
     },
     "summary": {
       "zh": "动态内容",
@@ -1202,7 +1130,7 @@ export const projects = [
       "en": "Dynamic content"
     },
     "group": "dynamic",
-    "coverSrc": "/media/gallery/dynamic/e8e336e550764218a9f43aeed14c1d_結果.webp",
+    "coverSrc": "/media/gallery/dynamic/f90cb5ad9f13fbbb8dadaa1c8eb2af.webp",
     "coverDimensions": {
       "width": 1500,
       "height": 1500,
@@ -1210,7 +1138,7 @@ export const projects = [
     },
     "gallery": [
       {
-        "src": "/media/gallery/dynamic/e8e336e550764218a9f43aeed14c1d_結果.webp",
+        "src": "/media/gallery/dynamic/f90cb5ad9f13fbbb8dadaa1c8eb2af.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
@@ -1218,16 +1146,16 @@ export const projects = [
     ],
     "previewVideo": null,
     "thumb": {
-      "src": "/media/gallery/dynamic/e8e336e550764218a9f43aeed14c1d_結果.webp",
-      "fallback": "/media/gallery/dynamic/e8e336e550764218a9f43aeed14c1d_結果.webp"
+      "src": "/media/gallery/dynamic/f90cb5ad9f13fbbb8dadaa1c8eb2af.webp",
+      "fallback": "/media/gallery/dynamic/f90cb5ad9f13fbbb8dadaa1c8eb2af.webp"
     }
   },
   {
-    "id": "dynamic-f90cb5ad9f13fbbb8dadaa1c8eb2af_結果",
-    "slug": "f90cb5ad9f13fbbb8dadaa1c8eb2af_結果",
+    "id": "dynamic-IMG_1964_",
+    "slug": "IMG_1964_",
     "title": {
-      "zh": "f90cb5ad9f13fbbb8dadaa1c8eb2af_結果",
-      "en": "f90cb5ad9f13fbbb8dadaa1c8eb2af_結果"
+      "zh": "IMG_1964_",
+      "en": "IMG_1964_"
     },
     "summary": {
       "zh": "动态内容",
@@ -1238,7 +1166,7 @@ export const projects = [
       "en": "Dynamic content"
     },
     "group": "dynamic",
-    "coverSrc": "/media/gallery/dynamic/f90cb5ad9f13fbbb8dadaa1c8eb2af_結果.webp",
+    "coverSrc": "/media/gallery/dynamic/IMG_1964_.webp",
     "coverDimensions": {
       "width": 1500,
       "height": 1500,
@@ -1246,7 +1174,7 @@ export const projects = [
     },
     "gallery": [
       {
-        "src": "/media/gallery/dynamic/f90cb5ad9f13fbbb8dadaa1c8eb2af_結果.webp",
+        "src": "/media/gallery/dynamic/IMG_1964_.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
@@ -1254,16 +1182,16 @@ export const projects = [
     ],
     "previewVideo": null,
     "thumb": {
-      "src": "/media/gallery/dynamic/f90cb5ad9f13fbbb8dadaa1c8eb2af_結果.webp",
-      "fallback": "/media/gallery/dynamic/f90cb5ad9f13fbbb8dadaa1c8eb2af_結果.webp"
+      "src": "/media/gallery/dynamic/IMG_1964_.webp",
+      "fallback": "/media/gallery/dynamic/IMG_1964_.webp"
     }
   },
   {
-    "id": "dynamic-IMG_1964_結果",
-    "slug": "IMG_1964_結果",
+    "id": "dynamic-IMG_7224_",
+    "slug": "IMG_7224_",
     "title": {
-      "zh": "IMG_1964_結果",
-      "en": "IMG_1964_結果"
+      "zh": "IMG_7224_",
+      "en": "IMG_7224_"
     },
     "summary": {
       "zh": "动态内容",
@@ -1274,7 +1202,7 @@ export const projects = [
       "en": "Dynamic content"
     },
     "group": "dynamic",
-    "coverSrc": "/media/gallery/dynamic/IMG_1964_結果.webp",
+    "coverSrc": "/media/gallery/dynamic/IMG_7224_.webp",
     "coverDimensions": {
       "width": 1500,
       "height": 1500,
@@ -1282,7 +1210,7 @@ export const projects = [
     },
     "gallery": [
       {
-        "src": "/media/gallery/dynamic/IMG_1964_結果.webp",
+        "src": "/media/gallery/dynamic/IMG_7224_.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
@@ -1290,16 +1218,16 @@ export const projects = [
     ],
     "previewVideo": null,
     "thumb": {
-      "src": "/media/gallery/dynamic/IMG_1964_結果.webp",
-      "fallback": "/media/gallery/dynamic/IMG_1964_結果.webp"
+      "src": "/media/gallery/dynamic/IMG_7224_.webp",
+      "fallback": "/media/gallery/dynamic/IMG_7224_.webp"
     }
   },
   {
-    "id": "dynamic-IMG_7224_結果",
-    "slug": "IMG_7224_結果",
+    "id": "dynamic-IMG_8763_",
+    "slug": "IMG_8763_",
     "title": {
-      "zh": "IMG_7224_結果",
-      "en": "IMG_7224_結果"
+      "zh": "IMG_8763_",
+      "en": "IMG_8763_"
     },
     "summary": {
       "zh": "动态内容",
@@ -1310,7 +1238,7 @@ export const projects = [
       "en": "Dynamic content"
     },
     "group": "dynamic",
-    "coverSrc": "/media/gallery/dynamic/IMG_7224_結果.webp",
+    "coverSrc": "/media/gallery/dynamic/IMG_8763_.webp",
     "coverDimensions": {
       "width": 1500,
       "height": 1500,
@@ -1318,7 +1246,7 @@ export const projects = [
     },
     "gallery": [
       {
-        "src": "/media/gallery/dynamic/IMG_7224_結果.webp",
+        "src": "/media/gallery/dynamic/IMG_8763_.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
@@ -1326,16 +1254,16 @@ export const projects = [
     ],
     "previewVideo": null,
     "thumb": {
-      "src": "/media/gallery/dynamic/IMG_7224_結果.webp",
-      "fallback": "/media/gallery/dynamic/IMG_7224_結果.webp"
+      "src": "/media/gallery/dynamic/IMG_8763_.webp",
+      "fallback": "/media/gallery/dynamic/IMG_8763_.webp"
     }
   },
   {
-    "id": "dynamic-IMG_8763_結果",
-    "slug": "IMG_8763_結果",
+    "id": "dynamic-IMG_8770_",
+    "slug": "IMG_8770_",
     "title": {
-      "zh": "IMG_8763_結果",
-      "en": "IMG_8763_結果"
+      "zh": "IMG_8770_",
+      "en": "IMG_8770_"
     },
     "summary": {
       "zh": "动态内容",
@@ -1346,7 +1274,7 @@ export const projects = [
       "en": "Dynamic content"
     },
     "group": "dynamic",
-    "coverSrc": "/media/gallery/dynamic/IMG_8763_結果.webp",
+    "coverSrc": "/media/gallery/dynamic/IMG_8770_.webp",
     "coverDimensions": {
       "width": 1500,
       "height": 1500,
@@ -1354,7 +1282,7 @@ export const projects = [
     },
     "gallery": [
       {
-        "src": "/media/gallery/dynamic/IMG_8763_結果.webp",
+        "src": "/media/gallery/dynamic/IMG_8770_.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
@@ -1362,16 +1290,16 @@ export const projects = [
     ],
     "previewVideo": null,
     "thumb": {
-      "src": "/media/gallery/dynamic/IMG_8763_結果.webp",
-      "fallback": "/media/gallery/dynamic/IMG_8763_結果.webp"
+      "src": "/media/gallery/dynamic/IMG_8770_.webp",
+      "fallback": "/media/gallery/dynamic/IMG_8770_.webp"
     }
   },
   {
-    "id": "dynamic-IMG_8770_結果",
-    "slug": "IMG_8770_結果",
+    "id": "dynamic-IMG_9035_",
+    "slug": "IMG_9035_",
     "title": {
-      "zh": "IMG_8770_結果",
-      "en": "IMG_8770_結果"
+      "zh": "IMG_9035_",
+      "en": "IMG_9035_"
     },
     "summary": {
       "zh": "动态内容",
@@ -1382,7 +1310,7 @@ export const projects = [
       "en": "Dynamic content"
     },
     "group": "dynamic",
-    "coverSrc": "/media/gallery/dynamic/IMG_8770_結果.webp",
+    "coverSrc": "/media/gallery/dynamic/IMG_9035_.webp",
     "coverDimensions": {
       "width": 1500,
       "height": 1500,
@@ -1390,7 +1318,7 @@ export const projects = [
     },
     "gallery": [
       {
-        "src": "/media/gallery/dynamic/IMG_8770_結果.webp",
+        "src": "/media/gallery/dynamic/IMG_9035_.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
@@ -1398,16 +1326,16 @@ export const projects = [
     ],
     "previewVideo": null,
     "thumb": {
-      "src": "/media/gallery/dynamic/IMG_8770_結果.webp",
-      "fallback": "/media/gallery/dynamic/IMG_8770_結果.webp"
+      "src": "/media/gallery/dynamic/IMG_9035_.webp",
+      "fallback": "/media/gallery/dynamic/IMG_9035_.webp"
     }
   },
   {
-    "id": "dynamic-IMG_9035_結果",
-    "slug": "IMG_9035_結果",
+    "id": "dynamic-IMG_9038_",
+    "slug": "IMG_9038_",
     "title": {
-      "zh": "IMG_9035_結果",
-      "en": "IMG_9035_結果"
+      "zh": "IMG_9038_",
+      "en": "IMG_9038_"
     },
     "summary": {
       "zh": "动态内容",
@@ -1418,7 +1346,7 @@ export const projects = [
       "en": "Dynamic content"
     },
     "group": "dynamic",
-    "coverSrc": "/media/gallery/dynamic/IMG_9035_結果.webp",
+    "coverSrc": "/media/gallery/dynamic/IMG_9038_.webp",
     "coverDimensions": {
       "width": 1500,
       "height": 1500,
@@ -1426,7 +1354,7 @@ export const projects = [
     },
     "gallery": [
       {
-        "src": "/media/gallery/dynamic/IMG_9035_結果.webp",
+        "src": "/media/gallery/dynamic/IMG_9038_.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
@@ -1434,16 +1362,16 @@ export const projects = [
     ],
     "previewVideo": null,
     "thumb": {
-      "src": "/media/gallery/dynamic/IMG_9035_結果.webp",
-      "fallback": "/media/gallery/dynamic/IMG_9035_結果.webp"
+      "src": "/media/gallery/dynamic/IMG_9038_.webp",
+      "fallback": "/media/gallery/dynamic/IMG_9038_.webp"
     }
   },
   {
-    "id": "dynamic-IMG_9038_結果",
-    "slug": "IMG_9038_結果",
+    "id": "dynamic-IMG_9070_",
+    "slug": "IMG_9070_",
     "title": {
-      "zh": "IMG_9038_結果",
-      "en": "IMG_9038_結果"
+      "zh": "IMG_9070_",
+      "en": "IMG_9070_"
     },
     "summary": {
       "zh": "动态内容",
@@ -1454,7 +1382,7 @@ export const projects = [
       "en": "Dynamic content"
     },
     "group": "dynamic",
-    "coverSrc": "/media/gallery/dynamic/IMG_9038_結果.webp",
+    "coverSrc": "/media/gallery/dynamic/IMG_9070_.webp",
     "coverDimensions": {
       "width": 1500,
       "height": 1500,
@@ -1462,7 +1390,7 @@ export const projects = [
     },
     "gallery": [
       {
-        "src": "/media/gallery/dynamic/IMG_9038_結果.webp",
+        "src": "/media/gallery/dynamic/IMG_9070_.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
@@ -1470,16 +1398,16 @@ export const projects = [
     ],
     "previewVideo": null,
     "thumb": {
-      "src": "/media/gallery/dynamic/IMG_9038_結果.webp",
-      "fallback": "/media/gallery/dynamic/IMG_9038_結果.webp"
+      "src": "/media/gallery/dynamic/IMG_9070_.webp",
+      "fallback": "/media/gallery/dynamic/IMG_9070_.webp"
     }
   },
   {
-    "id": "dynamic-IMG_9070_結果",
-    "slug": "IMG_9070_結果",
+    "id": "dynamic-IMG_9184_",
+    "slug": "IMG_9184_",
     "title": {
-      "zh": "IMG_9070_結果",
-      "en": "IMG_9070_結果"
+      "zh": "IMG_9184_",
+      "en": "IMG_9184_"
     },
     "summary": {
       "zh": "动态内容",
@@ -1490,7 +1418,7 @@ export const projects = [
       "en": "Dynamic content"
     },
     "group": "dynamic",
-    "coverSrc": "/media/gallery/dynamic/IMG_9070_結果.webp",
+    "coverSrc": "/media/gallery/dynamic/IMG_9184_.webp",
     "coverDimensions": {
       "width": 1500,
       "height": 1500,
@@ -1498,7 +1426,7 @@ export const projects = [
     },
     "gallery": [
       {
-        "src": "/media/gallery/dynamic/IMG_9070_結果.webp",
+        "src": "/media/gallery/dynamic/IMG_9184_.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
@@ -1506,16 +1434,16 @@ export const projects = [
     ],
     "previewVideo": null,
     "thumb": {
-      "src": "/media/gallery/dynamic/IMG_9070_結果.webp",
-      "fallback": "/media/gallery/dynamic/IMG_9070_結果.webp"
+      "src": "/media/gallery/dynamic/IMG_9184_.webp",
+      "fallback": "/media/gallery/dynamic/IMG_9184_.webp"
     }
   },
   {
-    "id": "dynamic-IMG_9184_結果",
-    "slug": "IMG_9184_結果",
+    "id": "dynamic-IMG_9200_",
+    "slug": "IMG_9200_",
     "title": {
-      "zh": "IMG_9184_結果",
-      "en": "IMG_9184_結果"
+      "zh": "IMG_9200_",
+      "en": "IMG_9200_"
     },
     "summary": {
       "zh": "动态内容",
@@ -1526,7 +1454,7 @@ export const projects = [
       "en": "Dynamic content"
     },
     "group": "dynamic",
-    "coverSrc": "/media/gallery/dynamic/IMG_9184_結果.webp",
+    "coverSrc": "/media/gallery/dynamic/IMG_9200_.webp",
     "coverDimensions": {
       "width": 1500,
       "height": 1500,
@@ -1534,7 +1462,7 @@ export const projects = [
     },
     "gallery": [
       {
-        "src": "/media/gallery/dynamic/IMG_9184_結果.webp",
+        "src": "/media/gallery/dynamic/IMG_9200_.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
@@ -1542,16 +1470,16 @@ export const projects = [
     ],
     "previewVideo": null,
     "thumb": {
-      "src": "/media/gallery/dynamic/IMG_9184_結果.webp",
-      "fallback": "/media/gallery/dynamic/IMG_9184_結果.webp"
+      "src": "/media/gallery/dynamic/IMG_9200_.webp",
+      "fallback": "/media/gallery/dynamic/IMG_9200_.webp"
     }
   },
   {
-    "id": "dynamic-IMG_9200_結果",
-    "slug": "IMG_9200_結果",
+    "id": "dynamic-IMG_9260_",
+    "slug": "IMG_9260_",
     "title": {
-      "zh": "IMG_9200_結果",
-      "en": "IMG_9200_結果"
+      "zh": "IMG_9260_",
+      "en": "IMG_9260_"
     },
     "summary": {
       "zh": "动态内容",
@@ -1562,7 +1490,7 @@ export const projects = [
       "en": "Dynamic content"
     },
     "group": "dynamic",
-    "coverSrc": "/media/gallery/dynamic/IMG_9200_結果.webp",
+    "coverSrc": "/media/gallery/dynamic/IMG_9260_.webp",
     "coverDimensions": {
       "width": 1500,
       "height": 1500,
@@ -1570,7 +1498,7 @@ export const projects = [
     },
     "gallery": [
       {
-        "src": "/media/gallery/dynamic/IMG_9200_結果.webp",
+        "src": "/media/gallery/dynamic/IMG_9260_.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
@@ -1578,16 +1506,16 @@ export const projects = [
     ],
     "previewVideo": null,
     "thumb": {
-      "src": "/media/gallery/dynamic/IMG_9200_結果.webp",
-      "fallback": "/media/gallery/dynamic/IMG_9200_結果.webp"
+      "src": "/media/gallery/dynamic/IMG_9260_.webp",
+      "fallback": "/media/gallery/dynamic/IMG_9260_.webp"
     }
   },
   {
-    "id": "dynamic-IMG_9260_結果",
-    "slug": "IMG_9260_結果",
+    "id": "dynamic-IMG_9267_",
+    "slug": "IMG_9267_",
     "title": {
-      "zh": "IMG_9260_結果",
-      "en": "IMG_9260_結果"
+      "zh": "IMG_9267_",
+      "en": "IMG_9267_"
     },
     "summary": {
       "zh": "动态内容",
@@ -1598,7 +1526,7 @@ export const projects = [
       "en": "Dynamic content"
     },
     "group": "dynamic",
-    "coverSrc": "/media/gallery/dynamic/IMG_9260_結果.webp",
+    "coverSrc": "/media/gallery/dynamic/IMG_9267_.webp",
     "coverDimensions": {
       "width": 1500,
       "height": 1500,
@@ -1606,7 +1534,7 @@ export const projects = [
     },
     "gallery": [
       {
-        "src": "/media/gallery/dynamic/IMG_9260_結果.webp",
+        "src": "/media/gallery/dynamic/IMG_9267_.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
@@ -1614,16 +1542,16 @@ export const projects = [
     ],
     "previewVideo": null,
     "thumb": {
-      "src": "/media/gallery/dynamic/IMG_9260_結果.webp",
-      "fallback": "/media/gallery/dynamic/IMG_9260_結果.webp"
+      "src": "/media/gallery/dynamic/IMG_9267_.webp",
+      "fallback": "/media/gallery/dynamic/IMG_9267_.webp"
     }
   },
   {
-    "id": "dynamic-IMG_9267_結果",
-    "slug": "IMG_9267_結果",
+    "id": "dynamic-IMG_9268_",
+    "slug": "IMG_9268_",
     "title": {
-      "zh": "IMG_9267_結果",
-      "en": "IMG_9267_結果"
+      "zh": "IMG_9268_",
+      "en": "IMG_9268_"
     },
     "summary": {
       "zh": "动态内容",
@@ -1634,7 +1562,7 @@ export const projects = [
       "en": "Dynamic content"
     },
     "group": "dynamic",
-    "coverSrc": "/media/gallery/dynamic/IMG_9267_結果.webp",
+    "coverSrc": "/media/gallery/dynamic/IMG_9268_.webp",
     "coverDimensions": {
       "width": 1500,
       "height": 1500,
@@ -1642,7 +1570,7 @@ export const projects = [
     },
     "gallery": [
       {
-        "src": "/media/gallery/dynamic/IMG_9267_結果.webp",
+        "src": "/media/gallery/dynamic/IMG_9268_.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
@@ -1650,16 +1578,16 @@ export const projects = [
     ],
     "previewVideo": null,
     "thumb": {
-      "src": "/media/gallery/dynamic/IMG_9267_結果.webp",
-      "fallback": "/media/gallery/dynamic/IMG_9267_結果.webp"
+      "src": "/media/gallery/dynamic/IMG_9268_.webp",
+      "fallback": "/media/gallery/dynamic/IMG_9268_.webp"
     }
   },
   {
-    "id": "dynamic-IMG_9268_結果",
-    "slug": "IMG_9268_結果",
+    "id": "dynamic-jyx01",
+    "slug": "jyx01",
     "title": {
-      "zh": "IMG_9268_結果",
-      "en": "IMG_9268_結果"
+      "zh": "jyx01",
+      "en": "jyx01"
     },
     "summary": {
       "zh": "动态内容",
@@ -1670,7 +1598,7 @@ export const projects = [
       "en": "Dynamic content"
     },
     "group": "dynamic",
-    "coverSrc": "/media/gallery/dynamic/IMG_9268_結果.webp",
+    "coverSrc": "/media/gallery/dynamic/jyx01.webp",
     "coverDimensions": {
       "width": 1500,
       "height": 1500,
@@ -1678,7 +1606,7 @@ export const projects = [
     },
     "gallery": [
       {
-        "src": "/media/gallery/dynamic/IMG_9268_結果.webp",
+        "src": "/media/gallery/dynamic/jyx01.webp",
         "width": 1500,
         "height": 1500,
         "aspectRatio": 1
@@ -1686,8 +1614,80 @@ export const projects = [
     ],
     "previewVideo": null,
     "thumb": {
-      "src": "/media/gallery/dynamic/IMG_9268_結果.webp",
-      "fallback": "/media/gallery/dynamic/IMG_9268_結果.webp"
+      "src": "/media/gallery/dynamic/jyx01.webp",
+      "fallback": "/media/gallery/dynamic/jyx01.webp"
+    }
+  },
+  {
+    "id": "dynamic-xd01",
+    "slug": "xd01",
+    "title": {
+      "zh": "xd01",
+      "en": "xd01"
+    },
+    "summary": {
+      "zh": "动态内容",
+      "en": "Dynamic content"
+    },
+    "description": {
+      "zh": "动态内容",
+      "en": "Dynamic content"
+    },
+    "group": "dynamic",
+    "coverSrc": "/media/gallery/dynamic/xd01.webp",
+    "coverDimensions": {
+      "width": 1500,
+      "height": 1500,
+      "aspectRatio": 1
+    },
+    "gallery": [
+      {
+        "src": "/media/gallery/dynamic/xd01.webp",
+        "width": 1500,
+        "height": 1500,
+        "aspectRatio": 1
+      }
+    ],
+    "previewVideo": null,
+    "thumb": {
+      "src": "/media/gallery/dynamic/xd01.webp",
+      "fallback": "/media/gallery/dynamic/xd01.webp"
+    }
+  },
+  {
+    "id": "dynamic-xq01",
+    "slug": "xq01",
+    "title": {
+      "zh": "xq01",
+      "en": "xq01"
+    },
+    "summary": {
+      "zh": "动态内容",
+      "en": "Dynamic content"
+    },
+    "description": {
+      "zh": "动态内容",
+      "en": "Dynamic content"
+    },
+    "group": "dynamic",
+    "coverSrc": "/media/gallery/dynamic/xq01.webp",
+    "coverDimensions": {
+      "width": 1500,
+      "height": 1500,
+      "aspectRatio": 1
+    },
+    "gallery": [
+      {
+        "src": "/media/gallery/dynamic/xq01.webp",
+        "width": 1500,
+        "height": 1500,
+        "aspectRatio": 1
+      }
+    ],
+    "previewVideo": null,
+    "thumb": {
+      "src": "/media/gallery/dynamic/xq01.webp",
+      "fallback": "/media/gallery/dynamic/xq01.webp"
     }
   }
 ]

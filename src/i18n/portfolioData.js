@@ -56,12 +56,12 @@ export const profile = {
   },
   about: {
     zh: [
-      '您好访客，我是网站的构建者，2002 年生于中国四川，2012年定居苏州，毕业于苏州工艺美术职业技术学院，喜欢探索新事物，习惯用实践验证想法，把灵感转化为真实可见的实体，喜欢风景，偏爱硬核，力量质感事物，如：网络信息，真实历史，经济，逻辑，硬件组装，未知事物，此网站是个人测试和实验，用作存放私人信息，方便展示些许个人资料和便捷下载文件的地方，开发和维护时间不足一天，后期将会从实验逐渐完善成正式个人网站。',
+      '您好访客，我是网站的构建者，2002 年生于中国四川，2012 年定居苏州，毕业于苏州工艺美术职业技术学院，喜欢探索新事物，习惯用实践验证想法，把灵感转化为真实可见的实体，喜欢风景，偏爱硬核、力量质感事物，如：网络信息，真实历史，经济，逻辑，硬件组装，未知事物，此网站是个人测试和实验，用作存放私人信息，方便展示些许个人资料和便捷下载文件的地方，后期将会从实验逐渐完善成正式个人网站。',
     ],
     en: [
       'Hello visitor, I am the builder of this website. I was born in 2002 in Sichuan, China and settled in Suzhou in 2012. I graduated from Suzhou Art & Design Technology Institute.',
       'I enjoy exploring new things and tend to test ideas through hands-on practice, turning inspiration into something real and visible. I like landscapes, and I am drawn to things with a hardcore, powerful, and substantial quality, such as network information, real history, economics, logic, hardware assembly, and unknown fields.',
-      'This website is a personal test and experiment. It is used to store private information, present a small part of my personal profile, and provide convenient file downloads. It has been developed and maintained for less than a day. In the future, it will gradually evolve from an experimental space into a more formal personal website.',
+      'This website is a personal test and experiment. It is used to store private information, present a small part of my personal profile, and provide convenient file downloads. In the future, it will gradually evolve from an experimental space into a more formal personal website.',
     ],
   },
   contact: {
